@@ -15,3 +15,8 @@
 - 19, 20 y 21 de enero de 2027, 9:00 a. m. – 6:00 p. m., Plaza Mayor Medellín, Stand RJ 104.
 - Fundo azul-marinho #03020E; bloco de data em degradê #0066FF → #1A2BE0.
 - Formatos: Feed 1080×1350, Story 1080×1920, Cards WhatsApp 1080×1350, Headers email 1200×600.
+
+## Imagens
+- Fotos anexadas no chat chegam comprimidas (ex.: 2000px webp ~46 KB) e perdem qualidade na exportação.
+  Sempre usar a foto original em alta já colocada no Figma (copiar o imageHash dela para as camadas "Foto modelo").
+- Colombiatex 2027: original 4096×2223 px "cobalt-shadows-and-satin-stripes" (imageHash 0b506b9bca6e099d055fa1cea27922e28ea27e93).
