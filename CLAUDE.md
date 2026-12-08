@@ -20,3 +20,8 @@
 - Fotos anexadas no chat chegam comprimidas (ex.: 2000px webp ~46 KB) e perdem qualidade na exportação.
   Sempre usar a foto original em alta já colocada no Figma (copiar o imageHash dela para as camadas "Foto modelo").
 - Colombiatex 2027: original 4096×2223 px "cobalt-shadows-and-satin-stripes" (imageHash 0b506b9bca6e099d055fa1cea27922e28ea27e93).
+
+## Convite Audaces + Vicunha Têxtil (Colombiatex 2027)
+- Seção "Convite Audaces + Vicunha" no Figma: Mobile 1080×1900, Feed 1080×1350, Story 1080×1920.
+- Estilo UI: cards #0E1433 com borda #2A3770 (raio 28), ícones em tile degradê azul, botão pill de local em degradê azul.
+- Logos: componentes "Logo Audaces / Branco" e "Logo Vicunha / Branco" (símbolo "V.") no arquivo.
